@@ -1,0 +1,8 @@
+element_id,panel,kind,label,value,unit,relation,source_ref,source_file,page,row,column,quote
+ga-a-008-stimulus,a,node,Stimulus,,,,materials/notes.md,,,,,cells were stimulated with 10 nM ligand for 2 h
+ga-a-011-receptor,a,node,Receptor,,,,materials/notes.md,,,,,receptor occupancy was required for the response
+ga-a-013-assembly,a,node,Assembly,,,,materials/notes.md,,,,,assembly increased 2.1-fold
+ga-a-016-line,a,edge,activate,,,activate,materials/notes.md,,,,,
+ga-a-018-line,a,edge,activate,,,activate,materials/notes.md,,,,,
+ga-c-046-rect,c,bar,Control / Readout,100,,,materials/notes.md,,,,,readout fell to 23.5 percent
+ga-c-051-rect,c,bar,Blocked / Readout,23.5,,,materials/notes.md,,,,,readout fell to 23.5 percent

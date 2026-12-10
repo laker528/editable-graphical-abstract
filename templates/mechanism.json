@@ -1,0 +1,55 @@
+{
+  "_comment": "Mechanism scheme: one chain with activation and inhibition, plus a readout panel. Replace labels and quotes with the paper's own words.",
+  "spec_version": "1.0",
+  "case_id": "replace-with-case-id",
+  "figure": {
+    "kind": "diagram",
+    "stem": "mechanism",
+    "canvas": {"preset": "double_column", "width_mm": 174, "height_mm": 110},
+    "dpi": 300,
+    "formats": ["svg", "png", "pdf"],
+    "title": "Mechanism in one line: what activates what, and where the block acts",
+    "subtitle": "Cell type, stimulus and timepoint from the methods",
+    "caption": "Scheme is drawn from the cited sentences; dashed arrows mark translocation."
+  },
+  "palette": "okabe_ito",
+  "layout": {"template": "main_left"},
+  "panels": [
+    {
+      "id": "a", "title": "Pathway", "role": "problem", "type": "diagram",
+      "nodes": [
+        {"id": "ligand", "label": "Ligand", "sublabel": "concentration", "shape": "ellipse", "fill": "c1",
+         "source": {"ref": "paper.pdf p2", "quote": "…"}},
+        {"id": "receptor", "label": "Receptor", "shape": "roundrect", "fill": "#FFFFFF",
+         "source": {"ref": "paper.pdf p2", "quote": "…"}},
+        {"id": "complex", "label": "Assembly", "shape": "hexagon", "fill": "c3",
+         "source": {"ref": "paper.pdf p2", "quote": "…"}},
+        {"id": "effector", "label": "Effector", "shape": "roundrect", "fill": "c2",
+         "source": {"ref": "paper.pdf p3", "quote": "…"}}
+      ],
+      "edges": [
+        {"from": "ligand", "to": "receptor", "kind": "activate", "source": {"ref": "paper.pdf p2"}},
+        {"from": "receptor", "to": "complex", "kind": "activate", "source": {"ref": "paper.pdf p2"}},
+        {"from": "complex", "to": "effector", "kind": "activate", "source": {"ref": "paper.pdf p3"}},
+        {"from": "receptor", "to": "effector", "kind": "inhibit", "label": "blocked by inhibitor",
+         "route": "curve", "source": {"ref": "paper.pdf p3"}}
+      ]
+    },
+    {
+      "id": "b", "title": "Readout", "role": "result", "type": "text",
+      "bullets": ["Effect size with unit and n.", "Condition under which it holds."]
+    },
+    {
+      "id": "c", "title": "Conclusion", "role": "conclusion", "type": "text",
+      "bullets": ["The step that is necessary for the readout."]
+    }
+  ],
+  "legend": {"items": [
+    {"label": "Ligand", "glyph": "swatch", "color": "c1"},
+    {"label": "Assembly", "glyph": "swatch", "color": "c3"},
+    {"label": "Activation", "glyph": "activate", "color": "#333333"},
+    {"label": "Inhibition", "glyph": "inhibit", "color": "#333333"}
+  ]},
+  "evidence": {"values": [], "entities": []},
+  "uncertainty": []
+}

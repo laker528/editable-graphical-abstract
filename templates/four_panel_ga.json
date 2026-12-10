@@ -1,0 +1,60 @@
+{
+  "_comment": "Four-panel graphical abstract. Replace every label, number and source. Panel c reads a result table; switch to inline series if the case has no CSV.",
+  "spec_version": "1.0",
+  "case_id": "replace-with-case-id",
+  "figure": {
+    "kind": "graphical_abstract",
+    "stem": "graphical_abstract",
+    "canvas": {"preset": "double_column"},
+    "dpi": 300,
+    "formats": ["svg", "png", "pdf"],
+    "title": "One sentence that states the claim, not the topic",
+    "subtitle": "Model, n, and the condition that bounds the claim",
+    "takeaway": "What changes if the result holds",
+    "caption": "Figure caption: what is shown, n, error definition."
+  },
+  "palette": "okabe_ito",
+  "layout": {"template": "grid", "cols": 2},
+  "panels": [
+    {
+      "id": "a", "title": "Problem", "role": "problem", "type": "diagram",
+      "nodes": [
+        {"id": "stimulus", "label": "Stimulus", "sublabel": "dose, duration", "shape": "ellipse",
+         "fill": "c1", "source": {"ref": "paper.pdf p1", "quote": "sentence that states the stimulus"}},
+        {"id": "sensor", "label": "Sensor", "shape": "roundrect", "fill": "#FFFFFF",
+         "source": {"ref": "paper.pdf p1", "quote": "sentence that names the sensor"}}
+      ],
+      "edges": [{"from": "stimulus", "to": "sensor", "kind": "activate",
+                 "source": {"ref": "paper.pdf p1", "quote": "sentence that states the relation"}}]
+    },
+    {
+      "id": "b", "title": "Method", "role": "method", "type": "text",
+      "bullets": ["System or sample actually measured.", "Assay, readout and timepoint."]
+    },
+    {
+      "id": "c", "title": "Key result", "role": "result", "type": "chart",
+      "chart": {
+        "type": "bar",
+        "categories": ["Control", "Condition"],
+        "series": [{"name": "Readout", "values": [1.0, 2.0], "err": [0.1, 0.2]}],
+        "unit": "unit",
+        "axes": {"xlabel": "Group", "ylabel": "Readout (unit)"},
+        "labels": {"values": true},
+        "source": {"ref": "figure_spec.json#panels.c"}
+      }
+    },
+    {
+      "id": "d", "title": "Conclusion", "role": "conclusion", "type": "text",
+      "bullets": ["What the result establishes.", "Under which condition it holds."]
+    }
+  ],
+  "legend": {"items": [
+    {"label": "Stimulus", "glyph": "swatch", "color": "c1"},
+    {"label": "Activation", "glyph": "activate", "color": "#333333"}
+  ]},
+  "evidence": {
+    "values": [],
+    "entities": []
+  },
+  "uncertainty": []
+}

@@ -1,0 +1,236 @@
+{
+  "all_pass": true,
+  "counts": {
+    "pass": 29,
+    "fail": 0,
+    "unverified": 1
+  },
+  "checks": [
+    {
+      "id": "layout.min_font_size",
+      "required": ">= 5.0 pt",
+      "measured": "5.00 pt",
+      "pass": true
+    },
+    {
+      "id": "layout.text_overflow",
+      "required": "0 truncated labels",
+      "measured": "0",
+      "pass": true
+    },
+    {
+      "id": "layout.elements_on_canvas",
+      "required": "all inside canvas",
+      "measured": "ok",
+      "pass": true
+    },
+    {
+      "id": "layout.text_on_canvas",
+      "required": "every label inside the canvas",
+      "measured": "0 outside",
+      "pass": true
+    },
+    {
+      "id": "layout.glyph_coverage",
+      "required": "CJK font installed",
+      "measured": "no CJK text",
+      "pass": null
+    },
+    {
+      "id": "content.four_elements",
+      "required": "problem, method, result, conclusion",
+      "measured": "conclusion,method,problem,result",
+      "pass": true
+    },
+    {
+      "id": "content.panels",
+      "required": ">= 3 panels",
+      "measured": "4",
+      "pass": true
+    },
+    {
+      "id": "content.no_empty_panel",
+      "required": "every panel has content",
+      "measured": "none",
+      "pass": true
+    },
+    {
+      "id": "content.figure_title",
+      "required": "non-empty title",
+      "measured": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine",
+      "pass": true
+    },
+    {
+      "id": "provenance.element_sources",
+      "required": "100% of nodes/edges/bars",
+      "measured": "7/7 (100%)",
+      "pass": true
+    },
+    {
+      "id": "provenance.values_declared",
+      "required": "every printed value in evidence table",
+      "measured": "2/2",
+      "pass": true
+    },
+    {
+      "id": "content.entities_drawn",
+      "required": "every declared entity appears in the figure",
+      "measured": "2/2",
+      "pass": true
+    },
+    {
+      "id": "content.axis_units",
+      "required": "numeric axes carry a label and a unit",
+      "measured": "ok",
+      "pass": true
+    },
+    {
+      "id": "content.series_legended",
+      "required": "every series is named in a legend",
+      "measured": "ok",
+      "pass": true
+    },
+    {
+      "id": "color.cvd_distinct",
+      "required": "dE >= 10 under deuteranopia",
+      "measured": "55.4",
+      "pass": true
+    },
+    {
+      "id": "color.grayscale_distinct",
+      "required": "luminance spread >= 0.05",
+      "measured": "0.10",
+      "pass": true
+    },
+    {
+      "id": "color.text_contrast",
+      "required": ">= 3.0 : 1",
+      "measured": "5.1 : 1",
+      "pass": true
+    },
+    {
+      "id": "export.svg_text_editable",
+      "required": ">= 5 <text> elements",
+      "measured": "37",
+      "pass": true
+    },
+    {
+      "id": "export.svg_no_raster",
+      "required": "no embedded raster",
+      "measured": "none",
+      "pass": true
+    },
+    {
+      "id": "export.svg_no_foreignobject",
+      "required": "no foreignObject",
+      "measured": "none",
+      "pass": true
+    },
+    {
+      "id": "export.svg_ids_unique",
+      "required": "unique ids",
+      "measured": "97 ids",
+      "pass": true
+    },
+    {
+      "id": "export.svg_panel_layers",
+      "required": "one group per panel",
+      "measured": "4",
+      "pass": true
+    },
+    {
+      "id": "export.png_dpi",
+      "required": "300 dpi",
+      "measured": "300 dpi",
+      "pass": true
+    },
+    {
+      "id": "export.png_pixel_size",
+      "required": "2126x1417 px",
+      "measured": "2125x1417 px",
+      "pass": true
+    },
+    {
+      "id": "export.pdf_single_page",
+      "required": "1 page",
+      "measured": "1",
+      "pass": true
+    },
+    {
+      "id": "export.pdf_page_size",
+      "required": "180.0x120.0 mm",
+      "measured": "180.0x120.0 mm",
+      "pass": true
+    },
+    {
+      "id": "export.pdf_fonts_embedded",
+      "required": "all fonts embedded",
+      "measured": "yes",
+      "pass": true
+    },
+    {
+      "id": "export.pdf_text_extractable",
+      "required": "> 20 characters",
+      "measured": "726 characters",
+      "pass": true
+    },
+    {
+      "id": "export.canvas_limit",
+      "required": "<= 210 x 297 mm",
+      "measured": "180 x 120 mm",
+      "pass": true
+    },
+    {
+      "id": "reproducibility.svg_hash_stable",
+      "required": "identical SVG on rebuild",
+      "measured": "identical",
+      "pass": true
+    }
+  ],
+  "files": [
+    {
+      "role": "editable",
+      "path": "demo_graphical_abstract.svg",
+      "bytes": 17339,
+      "sha256": "7be5499e4e6e313b3de13087cbe0be4ca3a07309400ffad69993d78856d35502"
+    },
+    {
+      "role": "preview",
+      "path": "demo_graphical_abstract_preview.png",
+      "bytes": 183350,
+      "sha256": "f1866aa24a685246faa43ca528e5aac1ec442860e094b1de80eedeb3e5908b66"
+    },
+    {
+      "role": "print",
+      "path": "demo_graphical_abstract.pdf",
+      "bytes": 32768,
+      "sha256": "e5993ffe541cc468d596c5923ba054b0f783f6b7fe34ce36e5204de1f7882829"
+    },
+    {
+      "role": "spec",
+      "path": "demo_graphical_abstract_spec.json",
+      "bytes": 5567,
+      "sha256": "2979b9c6eb8677dd0c0182923101ee5f3fc2d2812b052722ee86cdb092cc654a"
+    },
+    {
+      "role": "mapping",
+      "path": "mapping.csv",
+      "bytes": 729,
+      "sha256": "37bea4849d39983086ed5021658bdf4042b3ffd2a1ba6ccc32b01b60b905a369"
+    },
+    {
+      "role": "caption",
+      "path": "caption.txt",
+      "bytes": 91,
+      "sha256": "9a0d9b39c6c95e120d27fd1b34172778a573da317352ac3234b219afd41a9e87"
+    },
+    {
+      "role": "checks",
+      "path": "checks.json",
+      "bytes": 5134,
+      "sha256": "c93705745050fb32fd6759b294264dbaa40e7621ac69838b3c63f9f503f627d4"
+    }
+  ],
+  "generated_at": "2026-12-10T09:06:02+00:00",
+  "tool": "ga-skill 1.0.0"
+}

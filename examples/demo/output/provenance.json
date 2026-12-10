@@ -1,0 +1,142 @@
+{
+  "case_id": "example-demo",
+  "elements": [
+    {
+      "id": "ga-a-008-stimulus",
+      "panel": "a",
+      "op": "ellipse",
+      "kind": "node",
+      "label": "Stimulus",
+      "source": {
+        "ref": "materials/notes.md",
+        "quote": "cells were stimulated with 10 nM ligand for 2 h"
+      },
+      "shape": "ellipse",
+      "box": [
+        7.922,
+        29.432,
+        23.79,
+        15.753
+      ]
+    },
+    {
+      "id": "ga-a-011-receptor",
+      "panel": "a",
+      "op": "rect",
+      "kind": "node",
+      "label": "Receptor",
+      "source": {
+        "ref": "materials/notes.md",
+        "quote": "receptor occupancy was required for the response"
+      },
+      "shape": "roundrect",
+      "box": [
+        34.355,
+        29.432,
+        23.79,
+        15.753
+      ]
+    },
+    {
+      "id": "ga-a-013-assembly",
+      "panel": "a",
+      "op": "polygon",
+      "kind": "node",
+      "label": "Assembly",
+      "source": {
+        "ref": "materials/notes.md",
+        "quote": "assembly increased 2.1-fold"
+      },
+      "shape": "hexagon",
+      "box": [
+        60.788,
+        29.432,
+        23.79,
+        15.753
+      ]
+    },
+    {
+      "id": "ga-a-016-line",
+      "panel": "a",
+      "op": "line",
+      "kind": "edge",
+      "label": "activate",
+      "source": {
+        "ref": "materials/notes.md"
+      },
+      "relation": "activate",
+      "from": "lig",
+      "to": "rec"
+    },
+    {
+      "id": "ga-a-018-line",
+      "panel": "a",
+      "op": "line",
+      "kind": "edge",
+      "label": "activate",
+      "source": {
+        "ref": "materials/notes.md"
+      },
+      "relation": "activate",
+      "from": "rec",
+      "to": "asm"
+    },
+    {
+      "id": "ga-c-046-rect",
+      "panel": "c",
+      "op": "rect",
+      "kind": "bar",
+      "label": "Control / Readout",
+      "value": 100.0,
+      "source": {
+        "ref": "materials/notes.md",
+        "quote": "readout fell to 23.5 percent"
+      }
+    },
+    {
+      "id": "ga-c-051-rect",
+      "panel": "c",
+      "op": "rect",
+      "kind": "bar",
+      "label": "Blocked / Readout",
+      "value": 23.5,
+      "source": {
+        "ref": "materials/notes.md",
+        "quote": "readout fell to 23.5 percent"
+      }
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "path": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\figure_spec.json",
+      "name": "figure_spec.json",
+      "rel": "figure_spec.json",
+      "ext": ".json",
+      "bytes": 3755,
+      "sha256": "bf0370ed4dca1d5918ca0c0a13e193be3ef90694687d1d60e2825f0fe5dc8776",
+      "kind": "text"
+    },
+    {
+      "path": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\materials\\notes.md",
+      "name": "notes.md",
+      "rel": "materials\\notes.md",
+      "ext": ".md",
+      "bytes": 306,
+      "sha256": "e1ebeb8b306489dc8a7c01d6bf7d0057c96cb1c4fc56d39cb30ed421d96013e9",
+      "kind": "text"
+    }
+  ],
+  "text_blocks": [
+    {
+      "file": "figure_spec.json",
+      "page": null,
+      "text": "{\n  \"spec_version\": \"1.0\",\n  \"case_id\": \"example-demo\",\n  \"figure\": {\n    \"kind\": \"graphical_abstract\",\n    \"stem\": \"demo_graphical_abstract\",\n    \"canvas\": {\"preset\": \"double_column\"},\n    \"dpi\": 300,\n    \"formats\": [\"svg\", \"png\", \"pdf\"],\n    \"title\": \"EXAMPLE: a stimulus licenses an assembly that releases a cytokine\",\n    \"subtitle\": \"EXAMPLE — synthetic numbers, interface demonstration only\",\n    \"takeaway\": \"The block acts on the assembly step, not on the receptor.\",\n    \"caption\": \"EXAMPLE OUTPUT. Synthetic data written for this demonstration; not a platform case result.\"\n  },\n  \"palette\": \"okabe_ito\",\n  \"layout\": {\"template\": \"grid\", \"cols\": 2},\n  \"panels\": [\n    {\n      \"id\": \"a\", \"title\": \"Problem\", \"role\": \"problem\", \"type\": \"diagram\",\n      \"nodes\": [\n        {\"id\": \"lig\", \"label\": \"Stimulus\", \"sublabel\": \"10 nM, 2 h\", \"shape\": \"ellipse\", \"fill\": \"c1\",\n         \"source\": {\"ref\": \"materials/notes.md\", \"quote\": \"cells were stimulated with 10 nM ligand for 2 h\"}},\n        {\"id\": \"rec\", \"label\": \"Receptor\", \"shape\": \"roundrect\", \"fill\": \"#FFFFFF\",\n         \"source\": {\"ref\": \"materials/notes.md\", \"quote\": \"receptor occupancy was required for the response\"}},\n        {\"id\": \"asm\", \"label\": \"Assembly\", \"sublabel\": \"2.1-fold up\", \"shape\": \"hexagon\", \"fill\": \"c3\",\n         \"source\": {\"ref\": \"materials/notes.md\", \"quote\": \"assembly increased 2.1-fold\"}}\n      ],\n      \"edges\": [\n        {\"from\": \"lig\", \"to\": \"rec\", \"kind\": \"activate\", \"source\": {\"ref\": \"materials/notes.md\"}},\n        {\"from\": \"rec\", \"to\": \"asm\", \"kind\": \"activate\", \"source\": {\"ref\": \"materials/notes.md\"}}\n      ]\n    },\n    {\n      \"id\": \"b\", \"title\": \"Method\", \"role\": \"method\", \"type\": \"text\",\n      \"bullets\": [\"Primary cells, n = 3 independent donors.\",\n                  \"Readout sampled 6 h after stimulation.\"]\n    },\n    {\n      \"id\": \"c\", \"title\": \"Key result\", \"role\": \"result\", \"type\": \"chart\",\n      \"chart\": {\n        \"type\": \"bar\",\n        \"categories\": [\"Control\", \"Blocked\"],\n        \"series\": [{\"name\": \"Readout\", \"values\": [100.0, 23.5], \"err\": [8.0, 4.2],\n                    \"source\": {\"ref\": \"materials/notes.md\", \"quote\": \"readout fell to 23.5 percent\"}}],\n        \"unit\": \"%\",\n        \"axes\": {\"xlabel\": \"Condition\", \"ylabel\": \"Readout (% of control)\"},\n        \"labels\": {\"values\": true},\n        \"source\": {\"file\": \"materials/notes.md\", \"ref\": \"materials/notes.md#readout\"}\n      }\n    },\n    {\n      \"id\": \"d\", \"title\": \"Conclusion\", \"role\": \"conclusion\", \"type\": \"text\",\n      \"bullets\": [\"The block acts downstream of the receptor.\",\n                  \"Residual 23.5 % is receptor-independent.\"]\n    }\n  ],\n  \"legend\": {\"items\": [\n    {\"label\": \"Stimulus\", \"glyph\": \"swatch\", \"color\": \"c1\"},\n    {\"label\": \"Assembly\", \"glyph\": \"swatch\", \"color\": \"c3\"},\n    {\"label\": \"Activation\", \"glyph\": \"activate\", \"color\": \"#333333\"}\n  ]},\n  \"annotations\": [{\"type\": \"condition\", \"text\": \"37 °C, 5% CO2\"}],\n  \"evidence\": {\n    \"values\": [\n      {\"label\": \"2.1-fold\", \"value\": 2.1, \"unit\": \"fold\",\n       \"source\": {\"file\": \"materials/notes.md\", \"quote\": \"assembly increased 2.1-fold\"}},\n      {\"label\": \"100 %\", \"value\": 100.0, \"unit\": \"%\",\n       \"source\": {\"file\": \"materials/notes.md\", \"quote\": \"readout normalised to control = 100\"}},\n      {\"label\": \"23.5 %\", \"value\": 23.5, \"unit\": \"%\",\n       \"source\": {\"file\": \"materials/notes.md\", \"quote\": \"readout fell to 23.5 percent\"}}\n    ],\n    \"entities\": [\n      {\"name\": \"Receptor\", \"type\": \"protein\", \"source\": {\"ref\": \"materials/notes.md\"}},\n      {\"name\": \"Assembly\", \"type\": \"complex\", \"source\": {\"ref\": \"materials/notes.md\"}}\n    ]\n  },\n  \"provenance\": {\"source_line\": \"Sources: materials/notes.md (synthetic example)\"},\n  \"uncertainty\": [\"EXAMPLE: every number here is synthetic.\"]\n}\n"
+    },
+    {
+      "file": "notes.md",
+      "page": null,
+      "text": "# Example material (synthetic)\n\nCells were stimulated with 10 nM ligand for 2 h at 37 C, 5% CO2.\nReceptor occupancy was required for the response.\nAssembly increased 2.1-fold over unstimulated cells.\nReadout normalised to control = 100; readout fell to 23.5 percent when the assembly step was blocked.\n"
+    }
+  ]
+}

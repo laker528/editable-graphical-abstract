@@ -1,0 +1,6 @@
+﻿{
+  "case_id": "example-demo",
+  "task": "Draw a graphical abstract from materials/notes.md. This is a synthetic example shipped with the skill, not a platform case.",
+  "output_contract": {"figure.svg": "editable source", "figure.png": "preview", "mapping.csv": "element to source", "checks.json": "self checks"},
+  "note": "EXAMPLE"
+}

@@ -1,0 +1,43 @@
+{
+  "_comment": "Four-step workflow. Keep one verb per step; put the instrument or output in the sublabel.",
+  "spec_version": "1.0",
+  "case_id": "replace-with-case-id",
+  "figure": {
+    "kind": "diagram",
+    "stem": "workflow",
+    "canvas": {"preset": "double_column", "width_mm": 180, "height_mm": 95},
+    "dpi": 300,
+    "formats": ["svg", "png", "pdf"],
+    "title": "From sample to result in four steps",
+    "subtitle": "Each box is one protocol step; sublabels are the instrument or the output",
+    "caption": "Steps follow the protocol order; no step was merged or reordered."
+  },
+  "palette": "okabe_ito",
+  "layout": {"template": "row"},
+  "panels": [
+    {
+      "id": "a", "title": "Workflow", "role": "method", "type": "diagram",
+      "nodes": [
+        {"id": "s1", "label": "Collect and dissociate", "sublabel": "tissue → single cells",
+         "shape": "roundrect", "fill": "c1", "source": {"ref": "protocol.md step 1", "quote": "…"}},
+        {"id": "s2", "label": "Sort", "sublabel": "FACS, marker", "shape": "roundrect", "fill": "c2",
+         "source": {"ref": "protocol.md step 2", "quote": "…"}},
+        {"id": "s3", "label": "Library and sequence", "sublabel": "10x, platform", "shape": "roundrect",
+         "fill": "c3", "source": {"ref": "protocol.md step 3", "quote": "…"}},
+        {"id": "s4", "label": "Cluster and annotate", "sublabel": "treated vs control", "shape": "roundrect",
+         "fill": "c4", "source": {"ref": "protocol.md step 4", "quote": "…"}}
+      ],
+      "edges": [
+        {"from": "s1", "to": "s2", "kind": "flow", "source": {"ref": "protocol.md"}},
+        {"from": "s2", "to": "s3", "kind": "flow", "source": {"ref": "protocol.md"}},
+        {"from": "s3", "to": "s4", "kind": "flow", "source": {"ref": "protocol.md"}}
+      ]
+    }
+  ],
+  "legend": {"items": [
+    {"label": "Protocol step", "glyph": "swatch", "color": "c1"},
+    {"label": "Order", "glyph": "activate", "color": "#333333"}
+  ]},
+  "evidence": {"values": [], "entities": []},
+  "uncertainty": []
+}

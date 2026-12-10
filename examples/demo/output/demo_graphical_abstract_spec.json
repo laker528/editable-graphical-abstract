@@ -1,0 +1,248 @@
+{
+  "spec_version": "1.0",
+  "figure": {
+    "stem": "demo_graphical_abstract",
+    "canvas": {
+      "preset": "double_column"
+    },
+    "dpi": 300,
+    "formats": [
+      "svg",
+      "png",
+      "pdf"
+    ],
+    "title": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine",
+    "subtitle": "EXAMPLE — synthetic numbers, interface demonstration only",
+    "takeaway": "The block acts on the assembly step, not on the receptor.",
+    "caption": "EXAMPLE OUTPUT. Synthetic data written for this demonstration; not a platform case result.",
+    "kind": "graphical_abstract",
+    "width_mm": 180.0,
+    "height_mm": 120.0,
+    "canvas_preset": "double_column"
+  },
+  "style": {},
+  "palette": "okabe_ito",
+  "layout": {
+    "template": "grid",
+    "cols": 2
+  },
+  "panels": [
+    {
+      "id": "a",
+      "title": "Problem",
+      "role": "problem",
+      "type": "diagram",
+      "nodes": [
+        {
+          "id": "lig",
+          "label": "Stimulus",
+          "sublabel": "10 nM, 2 h",
+          "shape": "ellipse",
+          "fill": "c1",
+          "source": {
+            "ref": "materials/notes.md",
+            "quote": "cells were stimulated with 10 nM ligand for 2 h"
+          }
+        },
+        {
+          "id": "rec",
+          "label": "Receptor",
+          "shape": "roundrect",
+          "fill": "#FFFFFF",
+          "source": {
+            "ref": "materials/notes.md",
+            "quote": "receptor occupancy was required for the response"
+          }
+        },
+        {
+          "id": "asm",
+          "label": "Assembly",
+          "sublabel": "2.1-fold up",
+          "shape": "hexagon",
+          "fill": "c3",
+          "source": {
+            "ref": "materials/notes.md",
+            "quote": "assembly increased 2.1-fold"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "from": "lig",
+          "to": "rec",
+          "kind": "activate",
+          "source": {
+            "ref": "materials/notes.md"
+          }
+        },
+        {
+          "from": "rec",
+          "to": "asm",
+          "kind": "activate",
+          "source": {
+            "ref": "materials/notes.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Method",
+      "role": "method",
+      "type": "text",
+      "bullets": [
+        "Primary cells, n = 3 independent donors.",
+        "Readout sampled 6 h after stimulation."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Key result",
+      "role": "result",
+      "type": "chart",
+      "chart": {
+        "type": "bar",
+        "categories": [
+          "Control",
+          "Blocked"
+        ],
+        "series": [
+          {
+            "name": "Readout",
+            "values": [
+              100.0,
+              23.5
+            ],
+            "err": [
+              8.0,
+              4.2
+            ],
+            "source": {
+              "ref": "materials/notes.md",
+              "quote": "readout fell to 23.5 percent"
+            }
+          }
+        ],
+        "unit": "%",
+        "axes": {
+          "xlabel": "Condition",
+          "ylabel": "Readout (% of control)"
+        },
+        "labels": {
+          "values": true
+        },
+        "source": {
+          "file": "materials/notes.md",
+          "ref": "materials/notes.md#readout"
+        }
+      }
+    },
+    {
+      "id": "d",
+      "title": "Conclusion",
+      "role": "conclusion",
+      "type": "text",
+      "bullets": [
+        "The block acts downstream of the receptor.",
+        "Residual 23.5 % is receptor-independent."
+      ]
+    }
+  ],
+  "legend": {
+    "items": [
+      {
+        "label": "Stimulus",
+        "glyph": "swatch",
+        "color": "c1"
+      },
+      {
+        "label": "Assembly",
+        "glyph": "swatch",
+        "color": "c3"
+      },
+      {
+        "label": "Activation",
+        "glyph": "activate",
+        "color": "#333333"
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "type": "condition",
+      "text": "37 °C, 5% CO2"
+    }
+  ],
+  "evidence": {
+    "values": [
+      {
+        "label": "2.1-fold",
+        "value": 2.1,
+        "unit": "fold",
+        "source": {
+          "file": "materials/notes.md",
+          "quote": "assembly increased 2.1-fold"
+        }
+      },
+      {
+        "label": "100 %",
+        "value": 100.0,
+        "unit": "%",
+        "source": {
+          "file": "materials/notes.md",
+          "quote": "readout normalised to control = 100"
+        }
+      },
+      {
+        "label": "23.5 %",
+        "value": 23.5,
+        "unit": "%",
+        "source": {
+          "file": "materials/notes.md",
+          "quote": "readout fell to 23.5 percent"
+        }
+      },
+      {
+        "label": "100 %",
+        "value": 100.0,
+        "unit": "%",
+        "source": {
+          "file": "materials/notes.md",
+          "ref": "materials/notes.md#readout"
+        }
+      },
+      {
+        "label": "23.5 %",
+        "value": 23.5,
+        "unit": "%",
+        "source": {
+          "file": "materials/notes.md",
+          "ref": "materials/notes.md#readout"
+        }
+      }
+    ],
+    "entities": [
+      {
+        "name": "Receptor",
+        "type": "protein",
+        "source": {
+          "ref": "materials/notes.md"
+        }
+      },
+      {
+        "name": "Assembly",
+        "type": "complex",
+        "source": {
+          "ref": "materials/notes.md"
+        }
+      }
+    ]
+  },
+  "provenance": {
+    "source_line": "Sources: materials/notes.md (synthetic example)"
+  },
+  "uncertainty": [
+    "EXAMPLE: every number here is synthetic."
+  ],
+  "case_id": "example-demo"
+}

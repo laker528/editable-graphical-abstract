@@ -1,0 +1,35 @@
+{
+  "_comment": "Single data panel redrawn from a table. Point data.file/data.x/data.y at the case CSV; keep the unit in the column header.",
+  "spec_version": "1.0",
+  "case_id": "replace-with-case-id",
+  "figure": {
+    "kind": "chart",
+    "stem": "figure",
+    "canvas": {"width_mm": 89, "height_mm": 70},
+    "dpi": 600,
+    "formats": ["svg", "png", "pdf"],
+    "title": "Panel claim in one line",
+    "subtitle": "Mean ± SEM, n = 3",
+    "caption": "Bars are means from the source table; error bars are the SEM column."
+  },
+  "palette": "okabe_ito",
+  "layout": {"template": "row"},
+  "panels": [
+    {
+      "id": "a", "title": "", "role": "result", "type": "chart", "letter": false,
+      "chart": {
+        "type": "grouped_bar",
+        "data": {"file": "data/values.csv", "x": "Group", "y": ["Readout A (unit)", "Readout B (unit)"],
+                 "y_err": ["Readout A SEM (unit)", "Readout B SEM (unit)"]},
+        "axes": {"xlabel": "Group", "ylabel": "Readout (unit)", "grid": true},
+        "labels": {"values": false}
+      }
+    }
+  ],
+  "legend": {"items": [
+    {"label": "Readout A", "glyph": "swatch", "color": "c1"},
+    {"label": "Readout B", "glyph": "swatch", "color": "c2"}
+  ]},
+  "evidence": {"values": [], "entities": []},
+  "uncertainty": []
+}

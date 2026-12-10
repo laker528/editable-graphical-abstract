@@ -1,0 +1,552 @@
+{
+  "case_id": "example-demo",
+  "status": "ok",
+  "summary": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine — 4-panel graphical abstract (7 traceable elements), canvas 180x120 mm. Checks: 29 pass, 0 fail, 1 unverified. Status: ok.",
+  "figure": {
+    "title": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine",
+    "subtitle": "EXAMPLE — synthetic numbers, interface demonstration only",
+    "takeaway": "The block acts on the assembly step, not on the receptor.",
+    "canvas_mm": [
+      180.0,
+      120.0
+    ],
+    "dpi": 300,
+    "formats": [
+      "svg",
+      "png",
+      "pdf"
+    ]
+  },
+  "outputs": {
+    "editable": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract.svg",
+    "preview": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract_preview.png",
+    "print": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract.pdf",
+    "mapping": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\mapping.csv",
+    "checks": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\checks.json",
+    "caption": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\caption.txt",
+    "spec": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract_spec.json",
+    "result": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\result.json"
+  },
+  "artifacts": [
+    {
+      "role": "editable",
+      "path": "demo_graphical_abstract.svg",
+      "bytes": 17339,
+      "sha256": "7be5499e4e6e313b3de13087cbe0be4ca3a07309400ffad69993d78856d35502"
+    },
+    {
+      "role": "preview",
+      "path": "demo_graphical_abstract_preview.png",
+      "bytes": 183350,
+      "sha256": "f1866aa24a685246faa43ca528e5aac1ec442860e094b1de80eedeb3e5908b66"
+    },
+    {
+      "role": "print",
+      "path": "demo_graphical_abstract.pdf",
+      "bytes": 32768,
+      "sha256": "e5993ffe541cc468d596c5923ba054b0f783f6b7fe34ce36e5204de1f7882829"
+    },
+    {
+      "role": "mapping",
+      "path": "mapping.csv",
+      "bytes": 729,
+      "sha256": "37bea4849d39983086ed5021658bdf4042b3ffd2a1ba6ccc32b01b60b905a369"
+    },
+    {
+      "role": "checks",
+      "path": "checks.json",
+      "bytes": 5134,
+      "sha256": "c93705745050fb32fd6759b294264dbaa40e7621ac69838b3c63f9f503f627d4"
+    },
+    {
+      "role": "caption",
+      "path": "caption.txt",
+      "bytes": 91,
+      "sha256": "9a0d9b39c6c95e120d27fd1b34172778a573da317352ac3234b219afd41a9e87"
+    },
+    {
+      "role": "spec",
+      "path": "demo_graphical_abstract_spec.json",
+      "bytes": 5567,
+      "sha256": "2979b9c6eb8677dd0c0182923101ee5f3fc2d2812b052722ee86cdb092cc654a"
+    },
+    {
+      "role": "result",
+      "path": "result.json",
+      "bytes": 14910,
+      "sha256": "6616dc287d0d447a4e544b2c6fa4fa59d32171c53458bfdb8bc4590bf8b9b706"
+    }
+  ],
+  "contract": {
+    "figure.svg": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract.svg",
+    "figure.png": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract_preview.png",
+    "mapping.csv": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\mapping.csv",
+    "checks.json": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\checks.json"
+  },
+  "sources": [
+    {
+      "name": "figure_spec.json",
+      "file": "figure_spec.json",
+      "sha256": "bf0370ed4dca1d5918ca0c0a13e193be3ef90694687d1d60e2825f0fe5dc8776",
+      "pages": null,
+      "kind": "text",
+      "bytes": 3755
+    },
+    {
+      "name": "notes.md",
+      "file": "materials\\notes.md",
+      "sha256": "e1ebeb8b306489dc8a7c01d6bf7d0057c96cb1c4fc56d39cb30ed421d96013e9",
+      "pages": null,
+      "kind": "text",
+      "bytes": 306
+    }
+  ],
+  "evidence": {
+    "values": 5,
+    "entities": 2,
+    "elements": 7
+  },
+  "data_mapping": [
+    {
+      "element_id": "ga-a-008-stimulus",
+      "panel": "a",
+      "kind": "node",
+      "label": "Stimulus",
+      "value": "",
+      "unit": "",
+      "relation": "",
+      "source_ref": "materials/notes.md",
+      "source_file": "",
+      "page": "",
+      "row": "",
+      "column": "",
+      "quote": "cells were stimulated with 10 nM ligand for 2 h"
+    },
+    {
+      "element_id": "ga-a-011-receptor",
+      "panel": "a",
+      "kind": "node",
+      "label": "Receptor",
+      "value": "",
+      "unit": "",
+      "relation": "",
+      "source_ref": "materials/notes.md",
+      "source_file": "",
+      "page": "",
+      "row": "",
+      "column": "",
+      "quote": "receptor occupancy was required for the response"
+    },
+    {
+      "element_id": "ga-a-013-assembly",
+      "panel": "a",
+      "kind": "node",
+      "label": "Assembly",
+      "value": "",
+      "unit": "",
+      "relation": "",
+      "source_ref": "materials/notes.md",
+      "source_file": "",
+      "page": "",
+      "row": "",
+      "column": "",
+      "quote": "assembly increased 2.1-fold"
+    },
+    {
+      "element_id": "ga-a-016-line",
+      "panel": "a",
+      "kind": "edge",
+      "label": "activate",
+      "value": "",
+      "unit": "",
+      "relation": "activate",
+      "source_ref": "materials/notes.md",
+      "source_file": "",
+      "page": "",
+      "row": "",
+      "column": "",
+      "quote": ""
+    },
+    {
+      "element_id": "ga-a-018-line",
+      "panel": "a",
+      "kind": "edge",
+      "label": "activate",
+      "value": "",
+      "unit": "",
+      "relation": "activate",
+      "source_ref": "materials/notes.md",
+      "source_file": "",
+      "page": "",
+      "row": "",
+      "column": "",
+      "quote": ""
+    },
+    {
+      "element_id": "ga-c-046-rect",
+      "panel": "c",
+      "kind": "bar",
+      "label": "Control / Readout",
+      "value": "100",
+      "unit": "",
+      "relation": "",
+      "source_ref": "materials/notes.md",
+      "source_file": "",
+      "page": "",
+      "row": "",
+      "column": "",
+      "quote": "readout fell to 23.5 percent"
+    },
+    {
+      "element_id": "ga-c-051-rect",
+      "panel": "c",
+      "kind": "bar",
+      "label": "Blocked / Readout",
+      "value": "23.5",
+      "unit": "",
+      "relation": "",
+      "source_ref": "materials/notes.md",
+      "source_file": "",
+      "page": "",
+      "row": "",
+      "column": "",
+      "quote": "readout fell to 23.5 percent"
+    }
+  ],
+  "panels": {
+    "a": {
+      "box": [
+        4.0,
+        16.027,
+        84.5,
+        37.009
+      ],
+      "content": [
+        6.6,
+        24.181,
+        79.3,
+        26.255
+      ],
+      "role": "problem"
+    },
+    "b": {
+      "box": [
+        91.5,
+        16.027,
+        84.5,
+        37.009
+      ],
+      "content": [
+        94.1,
+        24.181,
+        79.3,
+        26.255
+      ],
+      "role": "method"
+    },
+    "c": {
+      "box": [
+        4.0,
+        56.036,
+        84.5,
+        37.009
+      ],
+      "content": [
+        6.6,
+        64.189,
+        79.3,
+        26.255
+      ],
+      "role": "result"
+    },
+    "d": {
+      "box": [
+        91.5,
+        56.036,
+        84.5,
+        37.009
+      ],
+      "content": [
+        94.1,
+        64.189,
+        79.3,
+        26.255
+      ],
+      "role": "conclusion"
+    }
+  },
+  "checks": {
+    "all_pass": true,
+    "counts": {
+      "pass": 29,
+      "fail": 0,
+      "unverified": 1
+    },
+    "blocking_failures": [],
+    "unverified": [
+      "layout.glyph_coverage"
+    ],
+    "items": [
+      {
+        "id": "layout.min_font_size",
+        "required": ">= 5.0 pt",
+        "measured": "5.00 pt",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "layout.text_overflow",
+        "required": "0 truncated labels",
+        "measured": "0",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "layout.elements_on_canvas",
+        "required": "all inside canvas",
+        "measured": "ok",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "layout.text_on_canvas",
+        "required": "every label inside the canvas",
+        "measured": "0 outside",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "layout.glyph_coverage",
+        "required": "CJK font installed",
+        "measured": "no CJK text",
+        "pass": null,
+        "detail": ""
+      },
+      {
+        "id": "content.four_elements",
+        "required": "problem, method, result, conclusion",
+        "measured": "conclusion,method,problem,result",
+        "pass": true,
+        "detail": "missing: "
+      },
+      {
+        "id": "content.panels",
+        "required": ">= 3 panels",
+        "measured": "4",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "content.no_empty_panel",
+        "required": "every panel has content",
+        "measured": "none",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "content.figure_title",
+        "required": "non-empty title",
+        "measured": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "provenance.element_sources",
+        "required": "100% of nodes/edges/bars",
+        "measured": "7/7 (100%)",
+        "pass": true,
+        "detail": "unreferenced: []"
+      },
+      {
+        "id": "provenance.values_declared",
+        "required": "every printed value in evidence table",
+        "measured": "2/2",
+        "pass": true,
+        "detail": "undeclared: []"
+      },
+      {
+        "id": "content.entities_drawn",
+        "required": "every declared entity appears in the figure",
+        "measured": "2/2",
+        "pass": true,
+        "detail": "missing: "
+      },
+      {
+        "id": "content.axis_units",
+        "required": "numeric axes carry a label and a unit",
+        "measured": "ok",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "content.series_legended",
+        "required": "every series is named in a legend",
+        "measured": "ok",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "color.cvd_distinct",
+        "required": "dE >= 10 under deuteranopia",
+        "measured": "55.4",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "color.grayscale_distinct",
+        "required": "luminance spread >= 0.05",
+        "measured": "0.10",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "color.text_contrast",
+        "required": ">= 3.0 : 1",
+        "measured": "5.1 : 1",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.svg_text_editable",
+        "required": ">= 5 <text> elements",
+        "measured": "37",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.svg_no_raster",
+        "required": "no embedded raster",
+        "measured": "none",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.svg_no_foreignobject",
+        "required": "no foreignObject",
+        "measured": "none",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.svg_ids_unique",
+        "required": "unique ids",
+        "measured": "97 ids",
+        "pass": true,
+        "detail": "duplicates: []"
+      },
+      {
+        "id": "export.svg_panel_layers",
+        "required": "one group per panel",
+        "measured": "4",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.png_dpi",
+        "required": "300 dpi",
+        "measured": "300 dpi",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.png_pixel_size",
+        "required": "2126x1417 px",
+        "measured": "2125x1417 px",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.pdf_single_page",
+        "required": "1 page",
+        "measured": "1",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.pdf_page_size",
+        "required": "180.0x120.0 mm",
+        "measured": "180.0x120.0 mm",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.pdf_fonts_embedded",
+        "required": "all fonts embedded",
+        "measured": "yes",
+        "pass": true,
+        "detail": "DJNSCF+DejaVuSans-Bold, ETWOMZ+DejaVuSans"
+      },
+      {
+        "id": "export.pdf_text_extractable",
+        "required": "> 20 characters",
+        "measured": "726 characters",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "export.canvas_limit",
+        "required": "<= 210 x 297 mm",
+        "measured": "180 x 120 mm",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "reproducibility.svg_hash_stable",
+        "required": "identical SVG on rebuild",
+        "measured": "identical",
+        "pass": true,
+        "detail": ""
+      }
+    ]
+  },
+  "reproducibility": {
+    "spec_sha256": "2979b9c6eb8677dd0c0182923101ee5f3fc2d2812b052722ee86cdb092cc654a",
+    "svg_sha256": "7be5499e4e6e313b3de13087cbe0be4ca3a07309400ffad69993d78856d35502",
+    "rebuild_svg_sha256": "7be5499e4e6e313b3de13087cbe0be4ca3a07309400ffad69993d78856d35502",
+    "identical_rebuild": true
+  },
+  "uncertainty": [
+    "EXAMPLE: every number here is synthetic."
+  ],
+  "changes": [
+    {
+      "step": "build",
+      "action": "rendered",
+      "detail": "no layout adjustment was needed; the figure was placed exactly as the spec asked"
+    }
+  ],
+  "limitations": [],
+  "environment": {
+    "python": "3.12.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "deps": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "PIL": "13.0.0",
+      "fitz": "1.27.2.3",
+      "fontTools": "4.69.1",
+      "openpyxl": "3.1.5"
+    },
+    "tool": "ga-skill",
+    "version": "1.0.0"
+  },
+  "generated_at": "2026-12-10T09:06:03+00:00",
+  "exports": {
+    "png": {
+      "size_px": [
+        2126,
+        1417
+      ],
+      "dpi": 300,
+      "png": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract_preview.png",
+      "pdf": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract.pdf"
+    },
+    "formats": [
+      "svg",
+      "png",
+      "pdf"
+    ]
+  },
+  "contract_files": []
+}
