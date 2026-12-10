@@ -1,7 +1,7 @@
 {
   "case_id": "example-demo",
   "status": "ok",
-  "summary": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine — 4-panel graphical abstract (7 traceable elements), canvas 180x120 mm. Checks: 29 pass, 0 fail, 1 unverified. Status: ok.",
+  "summary": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine — 4-panel graphical abstract (7 traceable elements), canvas 180x120 mm. Checks: 25 pass, 0 fail, 5 unverified. Status: ok.",
   "figure": {
     "title": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine",
     "subtitle": "EXAMPLE — synthetic numbers, interface demonstration only",
@@ -13,14 +13,13 @@
     "dpi": 300,
     "formats": [
       "svg",
-      "png",
-      "pdf"
+      "png"
     ]
   },
   "outputs": {
     "editable": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract.svg",
     "preview": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract_preview.png",
-    "print": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract.pdf",
+    "print": null,
     "mapping": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\mapping.csv",
     "checks": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\checks.json",
     "caption": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\caption.txt",
@@ -41,12 +40,6 @@
       "sha256": "f1866aa24a685246faa43ca528e5aac1ec442860e094b1de80eedeb3e5908b66"
     },
     {
-      "role": "print",
-      "path": "demo_graphical_abstract.pdf",
-      "bytes": 32768,
-      "sha256": "e5993ffe541cc468d596c5923ba054b0f783f6b7fe34ce36e5204de1f7882829"
-    },
-    {
       "role": "mapping",
       "path": "mapping.csv",
       "bytes": 729,
@@ -55,8 +48,8 @@
     {
       "role": "checks",
       "path": "checks.json",
-      "bytes": 5134,
-      "sha256": "c93705745050fb32fd6759b294264dbaa40e7621ac69838b3c63f9f503f627d4"
+      "bytes": 5104,
+      "sha256": "d21386733a25ada1024ac9cf9b211f238156e1259b7330e82039bed09eac7e4a"
     },
     {
       "role": "caption",
@@ -67,14 +60,14 @@
     {
       "role": "spec",
       "path": "demo_graphical_abstract_spec.json",
-      "bytes": 5567,
-      "sha256": "2979b9c6eb8677dd0c0182923101ee5f3fc2d2812b052722ee86cdb092cc654a"
+      "bytes": 5554,
+      "sha256": "fe2133584dfcdeb0de629e54a17d513f9b2ff853f6c639bda2613ac0b4d9533b"
     },
     {
       "role": "result",
       "path": "result.json",
-      "bytes": 14910,
-      "sha256": "6616dc287d0d447a4e544b2c6fa4fa59d32171c53458bfdb8bc4590bf8b9b706"
+      "bytes": 14662,
+      "sha256": "b99ed66ff836e1c0d24d2d15298c8392163a1490d516fe5232c83d150803cc63"
     }
   ],
   "contract": {
@@ -87,10 +80,10 @@
     {
       "name": "figure_spec.json",
       "file": "figure_spec.json",
-      "sha256": "bf0370ed4dca1d5918ca0c0a13e193be3ef90694687d1d60e2825f0fe5dc8776",
+      "sha256": "22a41fa631f32c811276ea3610121d3114dacce3933c98024b85219f7464c4ce",
       "pages": null,
       "kind": "text",
-      "bytes": 3755
+      "bytes": 3748
     },
     {
       "name": "notes.md",
@@ -278,13 +271,17 @@
   "checks": {
     "all_pass": true,
     "counts": {
-      "pass": 29,
+      "pass": 25,
       "fail": 0,
-      "unverified": 1
+      "unverified": 5
     },
     "blocking_failures": [],
     "unverified": [
-      "layout.glyph_coverage"
+      "layout.glyph_coverage",
+      "export.pdf_single_page",
+      "export.pdf_page_size",
+      "export.pdf_fonts_embedded",
+      "export.pdf_text_extractable"
     ],
     "items": [
       {
@@ -457,30 +454,30 @@
       },
       {
         "id": "export.pdf_single_page",
-        "required": "1 page",
-        "measured": "1",
-        "pass": true,
+        "required": "PDF present",
+        "measured": "not requested",
+        "pass": null,
         "detail": ""
       },
       {
         "id": "export.pdf_page_size",
-        "required": "180.0x120.0 mm",
-        "measured": "180.0x120.0 mm",
-        "pass": true,
+        "required": "PDF present",
+        "measured": "not requested",
+        "pass": null,
         "detail": ""
       },
       {
         "id": "export.pdf_fonts_embedded",
-        "required": "all fonts embedded",
-        "measured": "yes",
-        "pass": true,
-        "detail": "DJNSCF+DejaVuSans-Bold, ETWOMZ+DejaVuSans"
+        "required": "PDF present",
+        "measured": "not requested",
+        "pass": null,
+        "detail": ""
       },
       {
         "id": "export.pdf_text_extractable",
-        "required": "> 20 characters",
-        "measured": "726 characters",
-        "pass": true,
+        "required": "PDF present",
+        "measured": "not requested",
+        "pass": null,
         "detail": ""
       },
       {
@@ -500,7 +497,7 @@
     ]
   },
   "reproducibility": {
-    "spec_sha256": "2979b9c6eb8677dd0c0182923101ee5f3fc2d2812b052722ee86cdb092cc654a",
+    "spec_sha256": "fe2133584dfcdeb0de629e54a17d513f9b2ff853f6c639bda2613ac0b4d9533b",
     "svg_sha256": "7be5499e4e6e313b3de13087cbe0be4ca3a07309400ffad69993d78856d35502",
     "rebuild_svg_sha256": "7be5499e4e6e313b3de13087cbe0be4ca3a07309400ffad69993d78856d35502",
     "identical_rebuild": true
@@ -531,7 +528,7 @@
     "tool": "ga-skill",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-10T09:06:03+00:00",
+  "generated_at": "2026-12-10T09:49:55+00:00",
   "exports": {
     "png": {
       "size_px": [
@@ -539,13 +536,11 @@
         1417
       ],
       "dpi": 300,
-      "png": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract_preview.png",
-      "pdf": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract.pdf"
+      "png": "D:\\Deep_learning_experience\\项目学习\\harness-P1\\bohrium\\editable-graphical-abstract\\examples\\demo\\output\\demo_graphical_abstract_preview.png"
     },
     "formats": [
       "svg",
-      "png",
-      "pdf"
+      "png"
     ]
   },
   "contract_files": []

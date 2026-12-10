@@ -150,11 +150,16 @@ def write_readme(path, spec, scene_info, checks, artifacts, sources, uncertainty
     L = []
     L.append("# %s" % (fig.get("title") or "Graphical abstract"))
     L.append("")
-    L.append("Canvas %s x %s mm at %s dpi. Editable source: `%s`; preview: `%s`; print: `%s`."
+    parts = ["Canvas %s x %s mm at %s dpi."
              % (fmt_num(scene_info["width_mm"], 1), fmt_num(scene_info["height_mm"], 1),
-                fig.get("dpi"), os.path.basename(artifacts.get("editable") or ""),
-                os.path.basename(artifacts.get("preview") or ""),
-                os.path.basename(artifacts.get("print") or "")))
+                fig.get("dpi"))]
+    if artifacts.get("editable"):
+        parts.append("Editable source: `%s`." % os.path.basename(artifacts["editable"]))
+    if artifacts.get("preview"):
+        parts.append("Preview: `%s`." % os.path.basename(artifacts["preview"]))
+    if artifacts.get("print"):
+        parts.append("Print: `%s`." % os.path.basename(artifacts["print"]))
+    L.append(" ".join(parts))
     L.append("")
     L.append("## Panels")
     panels = scene_info.get("panels", {})

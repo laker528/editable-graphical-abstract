@@ -6,7 +6,7 @@
     "stem": "demo_graphical_abstract",
     "canvas": {"preset": "double_column"},
     "dpi": 300,
-    "formats": ["svg", "png", "pdf"],
+    "formats": ["svg", "png"],
     "title": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine",
     "subtitle": "EXAMPLE — synthetic numbers, interface demonstration only",
     "takeaway": "The block acts on the assembly step, not on the receptor.",

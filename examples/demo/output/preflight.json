@@ -1,9 +1,9 @@
 {
   "all_pass": true,
   "counts": {
-    "pass": 29,
+    "pass": 25,
     "fail": 0,
-    "unverified": 1
+    "unverified": 5
   },
   "checks": [
     {
@@ -152,27 +152,27 @@
     },
     {
       "id": "export.pdf_single_page",
-      "required": "1 page",
-      "measured": "1",
-      "pass": true
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null
     },
     {
       "id": "export.pdf_page_size",
-      "required": "180.0x120.0 mm",
-      "measured": "180.0x120.0 mm",
-      "pass": true
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null
     },
     {
       "id": "export.pdf_fonts_embedded",
-      "required": "all fonts embedded",
-      "measured": "yes",
-      "pass": true
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null
     },
     {
       "id": "export.pdf_text_extractable",
-      "required": "> 20 characters",
-      "measured": "726 characters",
-      "pass": true
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null
     },
     {
       "id": "export.canvas_limit",
@@ -201,16 +201,10 @@
       "sha256": "f1866aa24a685246faa43ca528e5aac1ec442860e094b1de80eedeb3e5908b66"
     },
     {
-      "role": "print",
-      "path": "demo_graphical_abstract.pdf",
-      "bytes": 32768,
-      "sha256": "e5993ffe541cc468d596c5923ba054b0f783f6b7fe34ce36e5204de1f7882829"
-    },
-    {
       "role": "spec",
       "path": "demo_graphical_abstract_spec.json",
-      "bytes": 5567,
-      "sha256": "2979b9c6eb8677dd0c0182923101ee5f3fc2d2812b052722ee86cdb092cc654a"
+      "bytes": 5554,
+      "sha256": "fe2133584dfcdeb0de629e54a17d513f9b2ff853f6c639bda2613ac0b4d9533b"
     },
     {
       "role": "mapping",
@@ -227,10 +221,10 @@
     {
       "role": "checks",
       "path": "checks.json",
-      "bytes": 5134,
-      "sha256": "c93705745050fb32fd6759b294264dbaa40e7621ac69838b3c63f9f503f627d4"
+      "bytes": 5104,
+      "sha256": "d21386733a25ada1024ac9cf9b211f238156e1259b7330e82039bed09eac7e4a"
     }
   ],
-  "generated_at": "2026-12-10T09:06:02+00:00",
+  "generated_at": "2026-12-10T09:49:53+00:00",
   "tool": "ga-skill 1.0.0"
 }

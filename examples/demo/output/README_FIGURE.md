@@ -1,6 +1,6 @@
 # EXAMPLE: a stimulus licenses an assembly that releases a cytokine
 
-Canvas 180 x 120 mm at 300 dpi. Editable source: `demo_graphical_abstract.svg`; preview: `demo_graphical_abstract_preview.png`; print: `demo_graphical_abstract.pdf`.
+Canvas 180 x 120 mm at 300 dpi. Editable source: `demo_graphical_abstract.svg`. Preview: `demo_graphical_abstract_preview.png`.
 
 ## Panels
 - **a**  — role: problem
@@ -13,11 +13,11 @@ Canvas 180 x 120 mm at 300 dpi. Editable source: `demo_graphical_abstract.svg`; 
 Open the SVG in Illustrator/Inkscape: each panel is a group `panel-<id>`, with subgroups per z-class (`shape`, `connector`, `text`). Every label is a `<text>` node; `data-ga-source` on each element points at the source file.
 
 ## Sources
-- `figure_spec.json` sha256 `bf0370ed4dca1d59`
+- `figure_spec.json` sha256 `22a41fa631f32c81`
 - `notes.md` sha256 `e1ebeb8b306489dc`
 
 ## Checks
-Pass 29, fail 0, unverified 1.
+Pass 25, fail 0, unverified 5.
 - `layout.min_font_size` PASS — required >= 5.0 pt, measured 5.00 pt
 - `layout.text_overflow` PASS — required 0 truncated labels, measured 0
 - `layout.elements_on_canvas` PASS — required all inside canvas, measured ok
@@ -42,10 +42,10 @@ Pass 29, fail 0, unverified 1.
 - `export.svg_panel_layers` PASS — required one group per panel, measured 4
 - `export.png_dpi` PASS — required 300 dpi, measured 300 dpi
 - `export.png_pixel_size` PASS — required 2126x1417 px, measured 2125x1417 px
-- `export.pdf_single_page` PASS — required 1 page, measured 1
-- `export.pdf_page_size` PASS — required 180.0x120.0 mm, measured 180.0x120.0 mm
-- `export.pdf_fonts_embedded` PASS — required all fonts embedded, measured yes
-- `export.pdf_text_extractable` PASS — required > 20 characters, measured 726 characters
+- `export.pdf_single_page` N/A  — required PDF present, measured not requested
+- `export.pdf_page_size` N/A  — required PDF present, measured not requested
+- `export.pdf_fonts_embedded` N/A  — required PDF present, measured not requested
+- `export.pdf_text_extractable` N/A  — required PDF present, measured not requested
 - `export.canvas_limit` PASS — required <= 210 x 297 mm, measured 180 x 120 mm
 - `reproducibility.svg_hash_stable` PASS — required identical SVG on rebuild, measured identical
 

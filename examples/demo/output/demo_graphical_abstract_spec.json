@@ -8,8 +8,7 @@
     "dpi": 300,
     "formats": [
       "svg",
-      "png",
-      "pdf"
+      "png"
     ],
     "title": "EXAMPLE: a stimulus licenses an assembly that releases a cytokine",
     "subtitle": "EXAMPLE — synthetic numbers, interface demonstration only",

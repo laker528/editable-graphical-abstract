@@ -1,8 +1,8 @@
 {
   "counts": {
-    "pass": 29,
+    "pass": 25,
     "fail": 0,
-    "unverified": 1
+    "unverified": 5
   },
   "all_pass": true,
   "items": [
@@ -176,30 +176,30 @@
     },
     {
       "id": "export.pdf_single_page",
-      "required": "1 page",
-      "measured": "1",
-      "pass": true,
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null,
       "detail": ""
     },
     {
       "id": "export.pdf_page_size",
-      "required": "180.0x120.0 mm",
-      "measured": "180.0x120.0 mm",
-      "pass": true,
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null,
       "detail": ""
     },
     {
       "id": "export.pdf_fonts_embedded",
-      "required": "all fonts embedded",
-      "measured": "yes",
-      "pass": true,
-      "detail": "DJNSCF+DejaVuSans-Bold, ETWOMZ+DejaVuSans"
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null,
+      "detail": ""
     },
     {
       "id": "export.pdf_text_extractable",
-      "required": "> 20 characters",
-      "measured": "726 characters",
-      "pass": true,
+      "required": "PDF present",
+      "measured": "not requested",
+      "pass": null,
       "detail": ""
     },
     {
@@ -217,5 +217,5 @@
       "detail": ""
     }
   ],
-  "generated_at": "2026-12-10T09:06:02+00:00"
+  "generated_at": "2026-12-10T09:49:53+00:00"
 }
